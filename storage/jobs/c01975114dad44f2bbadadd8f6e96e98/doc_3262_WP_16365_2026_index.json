@@ -1,0 +1,299 @@
+{
+  "cnr_no": "WP_16365_2026",
+  "pdf_name": "WP_16365_2026.pdf",
+  "document_id": 3262,
+  "document_code": "WP",
+  "case_type": "WP",
+  "case_number": 16365,
+  "case_year": 2026,
+  "batch_no": "BATCH_20261230_152507",
+  "page_count": 40,
+  "generated_at": "2026-12-30T09:55:28.214548+00:00",
+  "rows": [
+    {
+      "row_no": 1,
+      "source_page_no": 5,
+      "description": "Index",
+      "annexure_no": null,
+      "page_from": 1,
+      "page_to": 1,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 9,
+        "doccode1": 0,
+        "docdesc": "DOCUMENTS"
+      },
+      "sub_document_type": {
+        "doccode": 9,
+        "doccode1": 14,
+        "docdesc": "INDEX"
+      },
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "AUTO_OK",
+      "raw_text": "Index",
+      "others": {}
+    },
+    {
+      "row_no": 2,
+      "source_page_no": 5,
+      "description": "Chronology of events",
+      "annexure_no": null,
+      "page_from": 2,
+      "page_to": 2,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 97,
+        "doccode1": 0,
+        "docdesc": "CHRONOLOGY OF EVENTS"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "AUTO_OK",
+      "raw_text": "Chronology of events",
+      "others": {}
+    },
+    {
+      "row_no": 3,
+      "source_page_no": 5,
+      "description": "Writ Petition along with affidavit.",
+      "annexure_no": null,
+      "page_from": 3,
+      "page_to": 11,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 11,
+        "doccode1": 0,
+        "docdesc": "AFFIDAVIT"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "AUTO_OK",
+      "raw_text": "Writ Petition along with affidavit.",
+      "others": {}
+    },
+    {
+      "row_no": 4,
+      "source_page_no": 5,
+      "description": "List of documents",
+      "annexure_no": null,
+      "page_from": 12,
+      "page_to": 12,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 90,
+        "doccode1": 0,
+        "docdesc": "LIST OF DOCUMENTS"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "AUTO_OK",
+      "raw_text": "List of documents",
+      "others": {}
+    },
+    {
+      "row_no": 5,
+      "source_page_no": 5,
+      "description": "A copy of order dated 17.04.2025",
+      "annexure_no": "P/1",
+      "page_from": 13,
+      "page_to": 14,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": {
+        "doccode": 16,
+        "doccode1": 1,
+        "docdesc": "P1"
+      },
+      "remark": "A copy of order dated 17.04.2025",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "REVIEW",
+      "raw_text": "A copy of order dated 17.04.2025",
+      "others": {}
+    },
+    {
+      "row_no": 6,
+      "source_page_no": 5,
+      "description": "A copy of letter dated 27.09.1985",
+      "annexure_no": "P/2",
+      "page_from": 15,
+      "page_to": 15,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": {
+        "doccode": 16,
+        "doccode1": 2,
+        "docdesc": "P2"
+      },
+      "remark": "A copy of letter dated 27.09.1985",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "REVIEW",
+      "raw_text": "A copy of letter dated 27.09.1985",
+      "others": {}
+    },
+    {
+      "row_no": 7,
+      "source_page_no": 5,
+      "description": "A copy of order dated 03.11.1987 along with Patwari report",
+      "annexure_no": "P/3",
+      "page_from": 16,
+      "page_to": 25,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": {
+        "doccode": 16,
+        "doccode1": 3,
+        "docdesc": "P3"
+      },
+      "remark": "A copy of order dated 03.11.1987 along with Patwari report",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "REVIEW",
+      "raw_text": "A copy of order dated 03.11.1987 along with Patwari report",
+      "others": {}
+    },
+    {
+      "row_no": 8,
+      "source_page_no": 5,
+      "description": "The copy of order dated 26.01.1996",
+      "annexure_no": "P/4",
+      "page_from": 26,
+      "page_to": 26,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": {
+        "doccode": 16,
+        "doccode1": 4,
+        "docdesc": "P4"
+      },
+      "remark": "The copy of order dated 26.01.1996",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "REVIEW",
+      "raw_text": "The copy of order dated 26.01.1996",
+      "others": {}
+    },
+    {
+      "row_no": 9,
+      "source_page_no": 5,
+      "description": "The copies of orders of Gram Panchayat",
+      "annexure_no": "P/5",
+      "page_from": 28,
+      "page_to": 29,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": {
+        "doccode": 16,
+        "doccode1": 5,
+        "docdesc": "P5"
+      },
+      "remark": "The copies of orders of Gram Panchayat",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "REVIEW",
+      "raw_text": "The copies of orders of Gram Panchayat",
+      "others": {}
+    },
+    {
+      "row_no": 10,
+      "source_page_no": 5,
+      "description": "A copy of representation dated 31.03.2026",
+      "annexure_no": "P/6",
+      "page_from": 30,
+      "page_to": 32,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": {
+        "doccode": 16,
+        "doccode1": 6,
+        "docdesc": "P6"
+      },
+      "remark": "A copy of representation dated 31.03.2026",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "REVIEW",
+      "raw_text": "A copy of representation dated 31.03.2026",
+      "others": {}
+    },
+    {
+      "row_no": 11,
+      "source_page_no": 5,
+      "description": "A copy of order dated 16.04.2026 passed in WP/12771/2026.",
+      "annexure_no": "P/7",
+      "page_from": 33,
+      "page_to": 33,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": {
+        "doccode": 16,
+        "doccode1": 7,
+        "docdesc": "P7"
+      },
+      "remark": "A copy of order dated 16.04.2026 passed in WP/12771/2026.",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "REVIEW",
+      "raw_text": "A copy of order dated 16.04.2026 passed in WP/12771/2026.",
+      "others": {}
+    },
+    {
+      "row_no": 12,
+      "source_page_no": 5,
+      "description": "Vakalatnama",
+      "annexure_no": null,
+      "page_from": 34,
+      "page_to": 34,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 12,
+        "doccode1": 0,
+        "docdesc": "VAKALATNAMA"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "AUTO_OK",
+      "raw_text": "Vakalatnama",
+      "others": {}
+    }
+  ],
+  "others": {}
+}

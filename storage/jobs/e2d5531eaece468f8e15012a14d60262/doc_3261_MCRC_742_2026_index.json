@@ -1,0 +1,132 @@
+{
+  "cnr_no": "MCRC_742_2026",
+  "pdf_name": "MCRC_742_2026.pdf",
+  "document_id": 3261,
+  "document_code": "MCRC",
+  "case_type": "MCRC",
+  "case_number": 742,
+  "case_year": 2026,
+  "batch_no": "BATCH_20261230_152507",
+  "page_count": 19,
+  "generated_at": "2026-12-30T09:55:23.148200+00:00",
+  "rows": [
+    {
+      "row_no": 1,
+      "source_page_no": 4,
+      "description": "Index",
+      "annexure_no": null,
+      "page_from": 4,
+      "page_to": 4,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 9,
+        "doccode1": 0,
+        "docdesc": "DOCUMENTS"
+      },
+      "sub_document_type": {
+        "doccode": 9,
+        "doccode1": 14,
+        "docdesc": "INDEX"
+      },
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "AUTO_OK",
+      "raw_text": "Index",
+      "others": {}
+    },
+    {
+      "row_no": 2,
+      "source_page_no": 4,
+      "description": "Memo of application U/s Bhartiya Nagarik Suraksha Sanhita 2023",
+      "annexure_no": null,
+      "page_from": 5,
+      "page_to": 7,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 95,
+        "doccode1": 0,
+        "docdesc": "MEMO"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "AUTO_OK",
+      "raw_text": "Memo of application U/s Bhartiya Nagarik Suraksha Sanhita 2023",
+      "others": {}
+    },
+    {
+      "row_no": 3,
+      "source_page_no": 4,
+      "description": "Copy of FIR dated 13.11.2025",
+      "annexure_no": "A-1",
+      "page_from": 8,
+      "page_to": 12,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": {
+        "doccode": 16,
+        "doccode1": 61,
+        "docdesc": "A1"
+      },
+      "remark": "Copy of FIR dated 13.11.2025",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "AUTO_OK",
+      "raw_text": "Copy of FIR dated 13.11.2025",
+      "others": {}
+    },
+    {
+      "row_no": 4,
+      "source_page_no": 4,
+      "description": "Application for stay alongwith Affidavit",
+      "annexure_no": null,
+      "page_from": 13,
+      "page_to": 14,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 8,
+        "doccode1": 0,
+        "docdesc": "INTERLOCUTARY APPLICATION"
+      },
+      "sub_document_type": {
+        "doccode": 8,
+        "doccode1": 27,
+        "docdesc": "STAY APPLICATION"
+      },
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "AUTO_OK",
+      "raw_text": "Application for stay alongwith Affidavit",
+      "others": {}
+    },
+    {
+      "row_no": 5,
+      "source_page_no": 4,
+      "description": "Vakalatnama",
+      "annexure_no": null,
+      "page_from": 15,
+      "page_to": 15,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 12,
+        "doccode1": 0,
+        "docdesc": "VAKALATNAMA"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 1.0,
+      "status": "AUTO_OK",
+      "raw_text": "Vakalatnama",
+      "others": {}
+    }
+  ],
+  "others": {}
+}

@@ -1,0 +1,233 @@
+{
+  "cnr_no": "Hindi_CR_854_2025",
+  "pdf_name": "Hindi_CR_854_2025.pdf",
+  "document_id": 19,
+  "document_code": "HINDI",
+  "case_type": "HINDI",
+  "case_number": null,
+  "case_year": 2025,
+  "batch_no": "BATCH_20260717_153027",
+  "page_count": 42,
+  "generated_at": "2026-07-17T10:04:38.836398+00:00",
+  "rows": [
+    {
+      "row_no": 1,
+      "source_page_no": 4,
+      "description": "जनरल इंडेक्स",
+      "annexure_no": null,
+      "page_from": 1,
+      "page_to": 1,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 9,
+        "doccode1": 0,
+        "docdesc": "DOCUMENTS"
+      },
+      "sub_document_type": {
+        "doccode": 9,
+        "doccode1": 14,
+        "docdesc": "INDEX"
+      },
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 0.7,
+      "status": "AUTO_OK",
+      "raw_text": "जनरल इंडेक्स",
+      "others": {}
+    },
+    {
+      "row_no": 2,
+      "source_page_no": 4,
+      "description": "लिस्ट आफ इवेंट",
+      "annexure_no": null,
+      "page_from": 2,
+      "page_to": 2,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 90,
+        "doccode1": 0,
+        "docdesc": "LIST OF DOCUMENTS"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 0.65,
+      "status": "AUTO_OK",
+      "raw_text": "लिस्ट आफ इवेंट",
+      "others": {}
+    },
+    {
+      "row_no": 3,
+      "source_page_no": 4,
+      "description": "सिविल पुनरीक्षण मेमो मय शपथपत्र",
+      "annexure_no": null,
+      "page_from": 3,
+      "page_to": 13,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 11,
+        "doccode1": 0,
+        "docdesc": "AFFIDAVIT"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 0.65,
+      "status": "AUTO_OK",
+      "raw_text": "सिविल पुनरीक्षण मेमो मय शपथपत्र",
+      "others": {}
+    },
+    {
+      "row_no": 4,
+      "source_page_no": 4,
+      "description": "लिस्ट ऑफ डॉक्यूमेन्ट",
+      "annexure_no": null,
+      "page_from": 14,
+      "page_to": 14,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 90,
+        "doccode1": 0,
+        "docdesc": "LIST OF DOCUMENTS"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 0.65,
+      "status": "AUTO_OK",
+      "raw_text": "लिस्ट ऑफ डॉक्यूमेन्ट",
+      "others": {}
+    },
+    {
+      "row_no": 5,
+      "source_page_no": 4,
+      "description": "स्थागन हेतु आवेदन मय शपथपत्र",
+      "annexure_no": null,
+      "page_from": 15,
+      "page_to": 16,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 8,
+        "doccode1": 0,
+        "docdesc": "INTERLOCUTARY APPLICATION"
+      },
+      "sub_document_type": {
+        "doccode": 8,
+        "doccode1": 27,
+        "docdesc": "STAY APPLICATION"
+      },
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 0.7,
+      "status": "AUTO_OK",
+      "raw_text": "स्थागन हेतु आवेदन मय शपथपत्र",
+      "others": {}
+    },
+    {
+      "row_no": 6,
+      "source_page_no": 4,
+      "description": "आलोच्य आदेश दिनांक 09.07.2025 की प्रति",
+      "annexure_no": "पी/1",
+      "page_from": 17,
+      "page_to": 22,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 0.78,
+      "status": "AUTO_OK",
+      "raw_text": "आलोच्य आदेश दिनांक 09.07.2025 की प्रति",
+      "others": {}
+    },
+    {
+      "row_no": 7,
+      "source_page_no": 4,
+      "description": "वादपत्र की प्रति",
+      "annexure_no": "पी/2",
+      "page_from": 23,
+      "page_to": 32,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 0.7,
+      "status": "AUTO_OK",
+      "raw_text": "वादपत्र की प्रति",
+      "others": {}
+    },
+    {
+      "row_no": 8,
+      "source_page_no": 4,
+      "description": "आदेश 7 नियम 11 सीपीसी का आवेदन की प्रति।",
+      "annexure_no": "पी/3",
+      "page_from": 33,
+      "page_to": 35,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 0.7,
+      "status": "AUTO_OK",
+      "raw_text": "आदेश 7 नियम 11 सीपीसी का आवेदन की प्रति।",
+      "others": {}
+    },
+    {
+      "row_no": 9,
+      "source_page_no": 4,
+      "description": "आदेश 7 नियम 11 सीपीसी का आवेदन के जवाब की प्रति।",
+      "annexure_no": "पी/4",
+      "page_from": 36,
+      "page_to": 37,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 16,
+        "doccode1": 0,
+        "docdesc": "ANNEXURE"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 0.7,
+      "status": "AUTO_OK",
+      "raw_text": "आदेश 7 नियम 11 सीपीसी का आवेदन के जवाब की प्रति।",
+      "others": {}
+    },
+    {
+      "row_no": 10,
+      "source_page_no": 4,
+      "description": "वकालतनामा",
+      "annexure_no": null,
+      "page_from": 38,
+      "page_to": 39,
+      "receiving_date": null,
+      "doc_type": {
+        "doccode": 12,
+        "doccode1": 0,
+        "docdesc": "VAKALATNAMA"
+      },
+      "sub_document_type": null,
+      "remark": "",
+      "extraction_confidence": 1.0,
+      "verification_confidence": 0.65,
+      "status": "AUTO_OK",
+      "raw_text": "वकालतनामा",
+      "others": {}
+    }
+  ],
+  "others": {}
+}
